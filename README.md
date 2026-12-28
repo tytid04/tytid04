@@ -13,7 +13,7 @@ Most of my experience connects technical security controls with day-to-day opera
 - **KSU OWL Cyber CTF:** Competed in timed team challenges using Kali Linux, Wireshark, Nmap, and Burp Suite. I focused mostly on digital forensics and cryptography.
 
 #### Tools and Languages
-Linux (Ubuntu), Windows Server, OpenSSH, AppArmor, UFW, iptables, Cisco ASAv, Snort, Splunk, Sysmon, Wireshark, Nmap, Burp Suite, Nessus, Python, Bash, PostgreSQL, GitHub
+Linux (Ubuntu), Windows Server, OpenSSH, AppArmor, UFW, iptables, Cisco ASAv, Snort, Splunk, Sysmon, Wireshark, Nmap, Burp Suite, Python, Bash, PostgreSQL, GitHub
 
 #### What I Am Working On Next
 - Studying for CompTIA Security+ (SY0-701), with a target date of February 2027.
